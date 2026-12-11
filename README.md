@@ -27,9 +27,9 @@ HTML、CSS
 
 ### 使用しているツール　（Development Tools）
 
-Git、GitHub、Visual Studio Code、Eclipse、Intellij IDEA、notion、MySQL、Docker、JUnit、AWS、PostgreSQL
+Git、GitHub、Visual Studio Code、Eclipse、Intellij IDEA、notion、MySQL、Docker、JUnit、AWS、PostgreSQL、Ubuntu、RockyLinux
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,eclipse,notion,mysql,docker,aws,postgresql" /> <br /><br />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,eclipse,notion,mysql,docker,aws,postgresql,Ubuntu,RockyLinux" /> <br /><br />
 
 
 <p align="left">
